@@ -254,4 +254,8 @@ ecm_installed_library_check_include_strings(KPim6LdapCore
 if(BUILD_TESTING)
     add_subdirectory(autotests)
 endif()
-ecm_generate_qdoc(KPim6LdapCore ldapcore.qdocconf)
+ecm_generate_qdoc(KPim6LdapCore ldapcore.qdocconf
+    HEADERS
+        ${KLdapCore_HEADERS}
+        ldapcore_qdocmoduleheader.h
+)

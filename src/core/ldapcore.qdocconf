@@ -7,7 +7,6 @@ description = LDAP Core support library.
 
 documentationinheaders = true
 
-headerdirs += .
 sourcedirs += .
 
 excludedirs += \

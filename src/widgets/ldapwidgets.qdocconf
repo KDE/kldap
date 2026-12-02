@@ -7,7 +7,6 @@ description = LDAP Widgets support library.
 
 documentationinheaders = true
 
-headerdirs += .
 sourcedirs += .
 
 excludedirs += \

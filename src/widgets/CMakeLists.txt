@@ -157,4 +157,8 @@ ecm_installed_library_check_include_strings(KPim6LdapWidgets
     PREFIX KLDAPWidgets
 )
 
-ecm_generate_qdoc(KPim6LdapWidgets ldapwidgets.qdocconf)
+ecm_generate_qdoc(KPim6LdapWidgets ldapwidgets.qdocconf
+    HEADERS
+        ${KLdapWidgets_HEADERS}
+        ldapwidgets_qdocmoduleheader.h
+)
