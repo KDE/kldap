@@ -149,7 +149,7 @@ else()
     add_definitions(-DQT_NO_CONTEXTLESS_CONNECT)
     add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060B00)
 endif()
-ecm_set_disabled_deprecation_versions(QT 6.12.0 KF 6.32.0)
+ecm_set_disabled_deprecation_versions(QT 6.12.0 KF 6.33.0)
 
 find_package(Ldap)
 set_package_properties(
