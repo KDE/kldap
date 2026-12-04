@@ -259,7 +259,10 @@ int LdapConnection::connect()
     qCDebug(LDAP_CORE_LOG) << "setting timeout to:" << timeout;
 
     if (timeout) {
-        if (setOption(LDAP_OPT_TIMEOUT, &timeout) != LDAP_OPT_SUCCESS) {
+        // LDAP_OPT_TIMEOUT takes a struct timeval, not an int
+        struct timeval timeoutValue = {};
+        timeoutValue.tv_sec = timeout;
+        if (setOption(LDAP_OPT_TIMEOUT, &timeoutValue) != LDAP_OPT_SUCCESS) {
             ret = ldapErrorCode();
             d->mConnectionError = i18np("Cannot set timeout to %1 second.", "Cannot set timeout to %1 seconds.", timeout);
             close();
