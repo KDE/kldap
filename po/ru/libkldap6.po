@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:54+0000\n"
+"POT-Creation-Date: 2026-12-04 09:10+0000\n"
 "PO-Revision-Date: 2025-04-01 14:42+0300\n"
 "Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -46,7 +46,7 @@ msgstr "Ошибка при установлении подключения."
 msgid "Cannot set protocol version to %1."
 msgstr "Невозможно установить версию протокола %1."
 
-#: core/ldapconnection.cpp:264
+#: core/ldapconnection.cpp:267
 #, kde-format
 msgid "Cannot set timeout to %1 second."
 msgid_plural "Cannot set timeout to %1 seconds."
@@ -55,47 +55,47 @@ msgstr[1] "Невозможно установить время ожидания
 msgstr[2] "Невозможно установить время ожидания в %1 секунд."
 msgstr[3] "Невозможно установить время ожидания в 1 секунду."
 
-#: core/ldapconnection.cpp:276
+#: core/ldapconnection.cpp:279
 #, kde-format
 msgid "Could not set CA certificate file."
 msgstr "Не удалось установить файл сертификата удостоверяющего центра."
 
-#: core/ldapconnection.cpp:301
+#: core/ldapconnection.cpp:304
 #, kde-format
 msgid "Invalid TLS require certificate mode."
 msgstr "Неверный режим проверки сертификата TLS."
 
-#: core/ldapconnection.cpp:306
+#: core/ldapconnection.cpp:309
 #, kde-format
 msgid "Could not set TLS require certificate mode."
 msgstr "Не удалось установить режим проверки сертификата TLS."
 
-#: core/ldapconnection.cpp:315
+#: core/ldapconnection.cpp:318
 #, kde-format
 msgid "Could not initialize new TLS context."
 msgstr "Не удалось инициализировать новый контекст TLS."
 
-#: core/ldapconnection.cpp:332
+#: core/ldapconnection.cpp:335
 #, kde-format
 msgid "TLS support not available in the LDAP client libraries."
 msgstr "Нет поддержки TLS в клиентских библиотеках LDAP."
 
-#: core/ldapconnection.cpp:342
+#: core/ldapconnection.cpp:345
 #, kde-format
 msgid "Cannot set size limit."
 msgstr "Невозможно установить ограничение размера."
 
-#: core/ldapconnection.cpp:352
+#: core/ldapconnection.cpp:355
 #, kde-format
 msgid "Cannot set time limit."
 msgstr "Невозможно установить ограничение времени."
 
-#: core/ldapconnection.cpp:360
+#: core/ldapconnection.cpp:363
 #, kde-format
 msgid "Cannot initialize the SASL client."
 msgstr "Невозможно запустить клиент SASL."
 
-#: core/ldapconnection.cpp:437
+#: core/ldapconnection.cpp:440
 #, kde-format
 msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "

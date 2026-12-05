@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkldap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:54+0000\n"
+"POT-Creation-Date: 2026-12-04 09:10+0000\n"
 "PO-Revision-Date: 2024-12-29 01:55+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -36,53 +36,53 @@ msgstr "連線初始化時發生錯誤。"
 msgid "Cannot set protocol version to %1."
 msgstr "無法送出協定版本給 %1。"
 
-#: core/ldapconnection.cpp:264
+#: core/ldapconnection.cpp:267
 #, kde-format
 msgid "Cannot set timeout to %1 second."
 msgid_plural "Cannot set timeout to %1 seconds."
 msgstr[0] "無法設定時間限制為 %1 秒。"
 
-#: core/ldapconnection.cpp:276
+#: core/ldapconnection.cpp:279
 #, kde-format
 msgid "Could not set CA certificate file."
 msgstr "無法設定 CA 憑證檔。"
 
-#: core/ldapconnection.cpp:301
+#: core/ldapconnection.cpp:304
 #, kde-format
 msgid "Invalid TLS require certificate mode."
 msgstr "無效的 TLS 必須憑證模式 (TLS require certificate mode)。"
 
-#: core/ldapconnection.cpp:306
+#: core/ldapconnection.cpp:309
 #, kde-format
 msgid "Could not set TLS require certificate mode."
 msgstr "無法設定 TLS 必須憑證模式 (TLS require certificate mode)。"
 
-#: core/ldapconnection.cpp:315
+#: core/ldapconnection.cpp:318
 #, kde-format
 msgid "Could not initialize new TLS context."
 msgstr "無法初始化新 TLS 內文。"
 
-#: core/ldapconnection.cpp:332
+#: core/ldapconnection.cpp:335
 #, kde-format
 msgid "TLS support not available in the LDAP client libraries."
 msgstr "LDAP 用戶端函式庫不支援 TLS。"
 
-#: core/ldapconnection.cpp:342
+#: core/ldapconnection.cpp:345
 #, kde-format
 msgid "Cannot set size limit."
 msgstr "無法設定大小限制。"
 
-#: core/ldapconnection.cpp:352
+#: core/ldapconnection.cpp:355
 #, kde-format
 msgid "Cannot set time limit."
 msgstr "無法設定時間限制。"
 
-#: core/ldapconnection.cpp:360
+#: core/ldapconnection.cpp:363
 #, kde-format
 msgid "Cannot initialize the SASL client."
 msgstr "無法初始化 SASL 用戶端。"
 
-#: core/ldapconnection.cpp:437
+#: core/ldapconnection.cpp:440
 #, kde-format
 msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "

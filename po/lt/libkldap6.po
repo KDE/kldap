@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkldap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:54+0000\n"
+"POT-Creation-Date: 2026-12-04 09:10+0000\n"
 "PO-Revision-Date: 2026-03-26 01:07+0200\n"
 "Last-Translator: Remigijus Jarmalavičius <remigijus@jarmalavicius.lt>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -33,7 +33,7 @@ msgstr "Ryšio inicijavimo fazės metu įvyko klaida."
 msgid "Cannot set protocol version to %1."
 msgstr "Nepavyksta nustatyti protokolo versiją į %1."
 
-#: core/ldapconnection.cpp:264
+#: core/ldapconnection.cpp:267
 #, kde-format
 msgid "Cannot set timeout to %1 second."
 msgid_plural "Cannot set timeout to %1 seconds."
@@ -42,47 +42,47 @@ msgstr[1] "Nepavyksta nustatyti skirtąjį laiką į %1 sekundes."
 msgstr[2] "Nepavyksta nustatyti skirtąjį laiką į %1 sekundžių."
 msgstr[3] "Nepavyksta nustatyti skirtąjį laiką į %1 sekundę."
 
-#: core/ldapconnection.cpp:276
+#: core/ldapconnection.cpp:279
 #, kde-format
 msgid "Could not set CA certificate file."
 msgstr "Nepavyko nustatyti LĮ liudijimo failo."
 
-#: core/ldapconnection.cpp:301
+#: core/ldapconnection.cpp:304
 #, kde-format
 msgid "Invalid TLS require certificate mode."
 msgstr "Neteisinga TLS liudijimo reikalavimo veiksena."
 
-#: core/ldapconnection.cpp:306
+#: core/ldapconnection.cpp:309
 #, kde-format
 msgid "Could not set TLS require certificate mode."
 msgstr "Nepavyko nustatyti TLS liudijimo reikalavimo veiksenos."
 
-#: core/ldapconnection.cpp:315
+#: core/ldapconnection.cpp:318
 #, kde-format
 msgid "Could not initialize new TLS context."
 msgstr "Nepavyko inicijuoti naujo TLS konteksto."
 
-#: core/ldapconnection.cpp:332
+#: core/ldapconnection.cpp:335
 #, kde-format
 msgid "TLS support not available in the LDAP client libraries."
 msgstr "TLS nepalaikomas LDAP kliento programos bibliotekose."
 
-#: core/ldapconnection.cpp:342
+#: core/ldapconnection.cpp:345
 #, kde-format
 msgid "Cannot set size limit."
 msgstr "Nepavyksta nustatyti dydžio limito."
 
-#: core/ldapconnection.cpp:352
+#: core/ldapconnection.cpp:355
 #, kde-format
 msgid "Cannot set time limit."
 msgstr "Nepavyksta nustatyti laiko limito."
 
-#: core/ldapconnection.cpp:360
+#: core/ldapconnection.cpp:363
 #, kde-format
 msgid "Cannot initialize the SASL client."
 msgstr "Nepavyksta inicijuoti SASL kliento programos."
 
-#: core/ldapconnection.cpp:437
+#: core/ldapconnection.cpp:440
 #, kde-format
 msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "
