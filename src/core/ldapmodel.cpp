@@ -11,6 +11,7 @@
 #include <KLDAPCore/LdapClientSearchConfig>
 #include <KLDAPCore/LdapClientSearchConfigReadConfigJob>
 #include <KLDAPCore/LdapClientSearchConfigWriteConfigJob>
+#include <kconfig_version.h>
 using namespace KLDAPCore;
 using namespace Qt::Literals::StringLiterals;
 LdapModel::LdapModel(QObject *parent)
@@ -95,7 +96,11 @@ void LdapModel::save()
 
     group.writeEntry("NumSelectedHosts", selected);
     group.writeEntry("NumHosts", unselected);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 QList<LdapModel::ServerInfo> LdapModel::ldapServerInfo() const

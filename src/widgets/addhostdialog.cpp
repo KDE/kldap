@@ -25,6 +25,7 @@
 #include <QTabWidget>
 #include <QVBoxLayout>
 #include <QWindow>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace KLDAPWidgets;
@@ -65,7 +66,11 @@ void AddHostDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAddHostDialogPrivateGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 AddHostDialog::AddHostDialog(KLDAPCore::LdapServer *server, QWidget *parent)
