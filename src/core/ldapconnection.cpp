@@ -14,6 +14,13 @@
 #include <KLocalizedString>
 #include <cstdlib>
 
+// struct timeval for LDAP_OPT_TIMEOUT
+#if HAVE_SYS_TIME_H
+#include <sys/time.h>
+#elif defined(_WIN32)
+#include <winsock2.h>
+#endif
+
 #include <sasl/sasl.h>
 
 using namespace Qt::Literals::StringLiterals;
