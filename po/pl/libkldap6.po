@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 09:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:49+0000\n"
 "PO-Revision-Date: 2024-11-30 09:13+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: Polish <kde-i18n-doc@kde.org>\n"
@@ -17,22 +17,22 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
 
-#: core/ldapconnection.cpp:129
+#: core/ldapconnection.cpp:136
 #, kde-format
 msgid "No LDAP Support..."
 msgstr "Brak obsługi LDAP..."
 
-#: core/ldapconnection.cpp:246
+#: core/ldapconnection.cpp:253
 #, kde-format
 msgid "An error occurred during the connection initialization phase."
 msgstr "Podczas fazy inicjacji połączenia nastąpił błąd."
 
-#: core/ldapconnection.cpp:253
+#: core/ldapconnection.cpp:260
 #, kde-format
 msgid "Cannot set protocol version to %1."
 msgstr "Nie można ustawić wersji protokołu na %1."
 
-#: core/ldapconnection.cpp:267
+#: core/ldapconnection.cpp:274
 #, kde-format
 msgid "Cannot set timeout to %1 second."
 msgid_plural "Cannot set timeout to %1 seconds."
@@ -40,47 +40,47 @@ msgstr[0] "Nie można ustawić ograniczenia czasowego na %1 sekundę."
 msgstr[1] "Nie można ustawić ograniczenia czasowego na %1 sekundy."
 msgstr[2] "Nie można ustawić ograniczenia czasowego na %1 sekund."
 
-#: core/ldapconnection.cpp:279
+#: core/ldapconnection.cpp:286
 #, kde-format
 msgid "Could not set CA certificate file."
 msgstr "Nie można ustawić pliku certyfikatu CA."
 
-#: core/ldapconnection.cpp:304
+#: core/ldapconnection.cpp:311
 #, kde-format
 msgid "Invalid TLS require certificate mode."
 msgstr "Nieprawidłowy tryb TLS żądania certyfikatu."
 
-#: core/ldapconnection.cpp:309
+#: core/ldapconnection.cpp:316
 #, kde-format
 msgid "Could not set TLS require certificate mode."
 msgstr "Nie można ustawić trybu TLS żądania certyfikatu."
 
-#: core/ldapconnection.cpp:318
+#: core/ldapconnection.cpp:325
 #, kde-format
 msgid "Could not initialize new TLS context."
 msgstr "Nie można zainicjować nowego kontekstu TLS."
 
-#: core/ldapconnection.cpp:335
+#: core/ldapconnection.cpp:342
 #, kde-format
 msgid "TLS support not available in the LDAP client libraries."
 msgstr "Obsługa TLS jest niedostępna w bibliotekach klienta LDAP."
 
-#: core/ldapconnection.cpp:345
+#: core/ldapconnection.cpp:352
 #, kde-format
 msgid "Cannot set size limit."
 msgstr "Nie można ustawić ograniczenia rozmiaru."
 
-#: core/ldapconnection.cpp:355
+#: core/ldapconnection.cpp:362
 #, kde-format
 msgid "Cannot set time limit."
 msgstr "Nie można ustawić ograniczenia czasowego."
 
-#: core/ldapconnection.cpp:363
+#: core/ldapconnection.cpp:370
 #, kde-format
 msgid "Cannot initialize the SASL client."
 msgstr "Nie można zainicjować klienta SASL."
 
-#: core/ldapconnection.cpp:440
+#: core/ldapconnection.cpp:447
 #, kde-format
 msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "
@@ -95,18 +95,18 @@ msgstr ""
 msgid "Cannot access to server. Please reconfigure it."
 msgstr "Nie można uzyskać dostępu do serwera. Proszę ustawić go ponownie."
 
-#: widgets/addhostdialog.cpp:75
+#: widgets/addhostdialog.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Host"
 msgstr "Dodaj gospodarza"
 
-#: widgets/addhostdialog.cpp:94
+#: widgets/addhostdialog.cpp:99
 #, kde-format
 msgid "Configure"
 msgstr "Ustawienia"
 
-#: widgets/addhostdialog.cpp:103
+#: widgets/addhostdialog.cpp:108
 #, kde-format
 msgid "Activities"
 msgstr "Aktywności"

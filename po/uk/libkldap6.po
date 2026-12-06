@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkldap5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 09:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:49+0000\n"
 "PO-Revision-Date: 2024-11-27 08:35+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -21,22 +21,22 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
-#: core/ldapconnection.cpp:129
+#: core/ldapconnection.cpp:136
 #, kde-format
 msgid "No LDAP Support..."
 msgstr "Немає підтримки LDAP..."
 
-#: core/ldapconnection.cpp:246
+#: core/ldapconnection.cpp:253
 #, kde-format
 msgid "An error occurred during the connection initialization phase."
 msgstr "Під час фази ініціалізації з’єднання сталася помилка."
 
-#: core/ldapconnection.cpp:253
+#: core/ldapconnection.cpp:260
 #, kde-format
 msgid "Cannot set protocol version to %1."
 msgstr "Неможливо встановити версію протоколу до %1."
 
-#: core/ldapconnection.cpp:267
+#: core/ldapconnection.cpp:274
 #, kde-format
 msgid "Cannot set timeout to %1 second."
 msgid_plural "Cannot set timeout to %1 seconds."
@@ -45,47 +45,47 @@ msgstr[1] "Не вдається встановити тайм-аут у %1 се
 msgstr[2] "Не вдається встановити тайм-аут у %1 секунд."
 msgstr[3] "Не вдається встановити тайм-аут у %1 секунду."
 
-#: core/ldapconnection.cpp:279
+#: core/ldapconnection.cpp:286
 #, kde-format
 msgid "Could not set CA certificate file."
 msgstr "Не вдалося встановити файл сертифіката CA."
 
-#: core/ldapconnection.cpp:304
+#: core/ldapconnection.cpp:311
 #, kde-format
 msgid "Invalid TLS require certificate mode."
 msgstr "Некоректна вимога TLS щодо режиму сертифікації."
 
-#: core/ldapconnection.cpp:309
+#: core/ldapconnection.cpp:316
 #, kde-format
 msgid "Could not set TLS require certificate mode."
 msgstr "Не вдалося встановити запитаний TLS режим сертифікації."
 
-#: core/ldapconnection.cpp:318
+#: core/ldapconnection.cpp:325
 #, kde-format
 msgid "Could not initialize new TLS context."
 msgstr "Не вдалося ініціалізувати новий контекст TLS."
 
-#: core/ldapconnection.cpp:335
+#: core/ldapconnection.cpp:342
 #, kde-format
 msgid "TLS support not available in the LDAP client libraries."
 msgstr "Немає підтримки TLS в бібліотеках клієнта LDAP."
 
-#: core/ldapconnection.cpp:345
+#: core/ldapconnection.cpp:352
 #, kde-format
 msgid "Cannot set size limit."
 msgstr "Не вдається встановити обмеження на розмір."
 
-#: core/ldapconnection.cpp:355
+#: core/ldapconnection.cpp:362
 #, kde-format
 msgid "Cannot set time limit."
 msgstr "Не вдається встановити обмеження на час."
 
-#: core/ldapconnection.cpp:363
+#: core/ldapconnection.cpp:370
 #, kde-format
 msgid "Cannot initialize the SASL client."
 msgstr "Неможливо започаткувати клієнт SASL."
 
-#: core/ldapconnection.cpp:440
+#: core/ldapconnection.cpp:447
 #, kde-format
 msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "
@@ -102,18 +102,18 @@ msgstr ""
 "Не вдалося отримати доступ до сервера. Будь ласка, виконайте повторне "
 "налаштування."
 
-#: widgets/addhostdialog.cpp:75
+#: widgets/addhostdialog.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Host"
 msgstr "Додавання вузла"
 
-#: widgets/addhostdialog.cpp:94
+#: widgets/addhostdialog.cpp:99
 #, kde-format
 msgid "Configure"
 msgstr "Налаштувати"
 
-#: widgets/addhostdialog.cpp:103
+#: widgets/addhostdialog.cpp:108
 #, kde-format
 msgid "Activities"
 msgstr "Простори дій"

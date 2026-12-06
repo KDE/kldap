@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkldap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 09:10+0000\n"
+"POT-Creation-Date: 2026-12-05 18:49+0000\n"
 "PO-Revision-Date: 2010-12-13 09:23+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -19,69 +19,69 @@ msgstr ""
 "X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: core/ldapconnection.cpp:129
+#: core/ldapconnection.cpp:136
 #, kde-format
 msgid "No LDAP Support..."
 msgstr "គ្មាន​ការ​គាំទ្រ LDAP...​"
 
-#: core/ldapconnection.cpp:246
+#: core/ldapconnection.cpp:253
 #, kde-format
 msgid "An error occurred during the connection initialization phase."
 msgstr "កំហុស​មួយ​បាន​កើត​ឡើងខណៈពេល​​​ដំណាក់កាល​​ចាប់ផ្ដើម​កា​រតភ្ជាប់ ។"
 
-#: core/ldapconnection.cpp:253
+#: core/ldapconnection.cpp:260
 #, kde-format
 msgid "Cannot set protocol version to %1."
 msgstr "មិន​អាច​កំណត់​កំណែ​ពិធីការ​ទៅ %1 បាន​ឡើយ​ ។"
 
-#: core/ldapconnection.cpp:267
+#: core/ldapconnection.cpp:274
 #, kde-format
 msgid "Cannot set timeout to %1 second."
 msgid_plural "Cannot set timeout to %1 seconds."
 msgstr[0] "មិន​អាចកំណត់​ពេល​សម្រាក​ទៅ %1 វិនាទី ។"
 
-#: core/ldapconnection.cpp:279
+#: core/ldapconnection.cpp:286
 #, kde-format
 msgid "Could not set CA certificate file."
 msgstr ""
 
-#: core/ldapconnection.cpp:304
+#: core/ldapconnection.cpp:311
 #, kde-format
 msgid "Invalid TLS require certificate mode."
 msgstr ""
 
-#: core/ldapconnection.cpp:309
+#: core/ldapconnection.cpp:316
 #, kde-format
 msgid "Could not set TLS require certificate mode."
 msgstr ""
 
-#: core/ldapconnection.cpp:318
+#: core/ldapconnection.cpp:325
 #, fuzzy, kde-format
 #| msgid "Cannot initialize the SASL client."
 msgid "Could not initialize new TLS context."
 msgstr "មិន​អាច​ចាប់ផ្ដើម​​ម៉ាស៊ីន​ភ្ញៀវ SASL ។"
 
-#: core/ldapconnection.cpp:335
+#: core/ldapconnection.cpp:342
 #, kde-format
 msgid "TLS support not available in the LDAP client libraries."
 msgstr "មិន​មាន​ការ​គាំទ្រ TLS នៅ​ក្នុង​បណ្ណាល័យ​ម៉ាស៊ីន​ភ្ញៀវ LDAP ។"
 
-#: core/ldapconnection.cpp:345
+#: core/ldapconnection.cpp:352
 #, kde-format
 msgid "Cannot set size limit."
 msgstr "មិន​អាច​កំណត់​ដែន​កំណត់​​របស់​ទំហំ ។"
 
-#: core/ldapconnection.cpp:355
+#: core/ldapconnection.cpp:362
 #, kde-format
 msgid "Cannot set time limit."
 msgstr "មិន​អាច​កំណត់​ម៉ោង​កំណត់​បាន​ឡើយ​ ។"
 
-#: core/ldapconnection.cpp:363
+#: core/ldapconnection.cpp:370
 #, kde-format
 msgid "Cannot initialize the SASL client."
 msgstr "មិន​អាច​ចាប់ផ្ដើម​​ម៉ាស៊ីន​ភ្ញៀវ SASL ។"
 
-#: core/ldapconnection.cpp:440
+#: core/ldapconnection.cpp:447
 #, kde-format
 msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "
@@ -95,19 +95,19 @@ msgstr ""
 msgid "Cannot access to server. Please reconfigure it."
 msgstr "មិន​អាច​ចូលដំណើរការ​ទៅកាន់​ម៉ាស៊ីន​បម្រើ​បានទេ ។ សូម​កំណត់​រចនាសម្ព័ន្ធ​វា​ម្ដង​ទៀត ។"
 
-#: widgets/addhostdialog.cpp:75
+#: widgets/addhostdialog.cpp:80
 #, fuzzy, kde-format
 #| msgid "Host:"
 msgctxt "@title:window"
 msgid "Add Host"
 msgstr "ម៉ាស៊ីន ៖"
 
-#: widgets/addhostdialog.cpp:94
+#: widgets/addhostdialog.cpp:99
 #, kde-format
 msgid "Configure"
 msgstr ""
 
-#: widgets/addhostdialog.cpp:103
+#: widgets/addhostdialog.cpp:108
 #, kde-format
 msgid "Activities"
 msgstr ""
