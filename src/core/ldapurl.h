@@ -34,9 +34,8 @@ class KLDAP_CORE_EXPORT LdapUrl : public QUrl
 {
 public:
     /*!
-     * \class KLDAPCore::LdapUrl::
-     * \inmodule LdapCore
-     * \inheaderfile KLDAPCore/LdapUrl
+     * \typealias KLDAPCore::LdapUrl::Extension
+     *
      * A class holding the extension name and state whether
      * the extension is critical.
      */
@@ -50,6 +49,8 @@ public:
     };
 
     /*!
+     * \typealias KLDAPCore::LdapUrl::Scope
+     *
      * Describes the scope of the LDAP url.
      */
     using Scope = enum {

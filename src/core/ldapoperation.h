@@ -33,6 +33,9 @@ namespace KLDAPCore
 class KLDAP_CORE_EXPORT LdapOperation
 {
 public:
+    /*!
+     * \typealias KLDAPCore::LdapOperation::ModType
+     */
     using ModType = enum {
         Mod_None,
         Mod_Add,
@@ -40,6 +43,9 @@ public:
         Mod_Del,
     };
 
+    /*!
+     * \typealias KLDAPCore::LdapOperation::ResultType
+     */
     using ResultType = enum {
         RES_BIND = 0x61,
         RES_SEARCH_ENTRY = 0x64,
@@ -55,9 +61,7 @@ public:
     };
 
     /*!
-     * \class KLDAPCore::LdapOperation::
-     * \inmodule LdapCore
-     * \inheaderfile KLDAPCore/LdapOperation
+     * \typealias KLDAPCore::LdapOperation::ModOp
      */
     using ModOp = struct {
         /*!

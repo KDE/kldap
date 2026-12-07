@@ -31,6 +31,9 @@ namespace KLDAPCore
 class KLDAP_CORE_EXPORT Ldif
 {
 public:
+    /*!
+     * \typealias KLDAPCore::Ldif::ParseValue
+     */
     using ParseValue = enum {
         None,
         NewEntry,
@@ -41,6 +44,9 @@ public:
         MoreData
     };
 
+    /*!
+     * \typealias KLDAPCore::Ldif::EntryType
+     */
     using EntryType = enum {
         Entry_None,
         Entry_Add,
@@ -49,6 +55,9 @@ public:
         Entry_Modrdn
     };
 
+    /*!
+     * \typealias KLDAPCore::Ldif::ModType
+     */
     using ModType = enum {
         Mod_None,
         Mod_Add,

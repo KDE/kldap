@@ -60,6 +60,8 @@ public:
     ~LdapServer();
 
     /*!
+     * \typealias KLDAPCore::LdapServer::Security
+     *
      * Describes the encryption settings that can be used
      * for the LDAP connection.
      */
@@ -70,6 +72,8 @@ public:
     };
 
     /*!
+     * \typealias KLDAPCore::LdapServer::Auth
+     *
      * Describes the authentication method that can be used
      * for the LDAP connection.
      */
@@ -80,6 +84,8 @@ public:
     };
 
     /*!
+     * \typealias KLDAPCore::LdapServer::TLSRequireCertificate
+     *
      * Describes the certificate request and check behaviour
      * for TLS/SSL connections.
      */

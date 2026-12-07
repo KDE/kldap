@@ -45,6 +45,8 @@ struct LdapResultObject {
  */
 struct LdapResult {
     /*!
+     * \typealias KLDAPCore::LdapResult::List
+     *
      * A list of LdapResult objects.
      */
     using List = QList<LdapResult>;
