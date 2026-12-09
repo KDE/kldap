@@ -21,7 +21,7 @@ namespace KLDAPWidgets
 class AddHostDialogPrivate;
 /*!
  * \class KLDAPWidgets::AddHostDialog
- * \ inmodule LdapWidgets
+ * \inmodule LdapWidgets
  * \inheaderfile KLDAPWidgets/AddHostDialog
  *
  * \brief The AddHostDialog class

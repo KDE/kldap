@@ -11,7 +11,7 @@ namespace KLDAPWidgets
 {
 /*!
  * \class KLDAPWidgets::LdapActivitiesAbstractPlugin
- * \ inmodule LdapWidgets
+ * \inmodule LdapWidgets
  * \inheaderfile KLDAPWidgets/LdapActivitiesAbstractPlugin
  *
  * \brief The LdapActivitiesAbstractPlugin class

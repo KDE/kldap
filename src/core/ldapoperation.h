@@ -75,6 +75,9 @@ public:
         QList<QByteArray> values;
     };
 
+    /*!
+     * \typealias KLDAPCore::LdapOperation::ModOps
+     */
     using ModOps = QList<ModOp>;
 
     /*!
@@ -109,6 +112,9 @@ public:
         QString password;
     };
 
+    /*!
+     * \typealias KLDAPCore::LdapOperation::SASL_Callback_Proc
+     */
     using SASL_Callback_Proc = int(SASL_Credentials &, void *);
 
     /*!

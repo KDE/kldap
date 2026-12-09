@@ -20,7 +20,7 @@ namespace KLDAPWidgets
 /*!
   \brief LDAP Configuration widget
   \class KLDAPWidgets::LdapConfigWidget
-  \ inmodule LdapWidgets
+  \inmodule LdapWidgets
   \inheaderfile KLDAPWidgets/LdapConfigWidget
 
   This class can be used to query the user for LDAP connection parameters.

@@ -27,7 +27,7 @@ namespace KLDAPWidgets
 {
 /*!
  * \class KLDAPWidgets::LdapConfigureWidgetNg
- * \ inmodule LdapWidgets
+ * \inmodule LdapWidgets
  * \inheaderfile KLDAPWidgets/LdapConfigureWidgetNg
  *
  * \brief The LdapConfigureWidgetNg class
