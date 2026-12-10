@@ -55,7 +55,6 @@ target_link_libraries(
         KF6::WidgetsAddons
         KF6::ConfigCore
         KF6::CoreAddons
-        KF6::KIOCore
         KF6::ConfigGui
         qt6keychain
 )
