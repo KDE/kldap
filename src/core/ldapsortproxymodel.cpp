@@ -58,12 +58,8 @@ void LdapSortProxyModel::setLdapActivitiesAbstract(LdapActivitiesAbstract *newId
 
 void LdapSortProxyModel::slotInvalidateFilter()
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 bool LdapSortProxyModel::enablePlasmaActivities() const
@@ -74,15 +70,9 @@ bool LdapSortProxyModel::enablePlasmaActivities() const
 void LdapSortProxyModel::setEnablePlasmaActivities(bool newEnablePlasmaActivities)
 {
     if (mEnablePlasmaActivities != newEnablePlasmaActivities) {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mEnablePlasmaActivities = newEnablePlasmaActivities;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
     }
 }
 
