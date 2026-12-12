@@ -31,7 +31,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace KLDAPWidgets;
 namespace
 {
-const char myAddHostDialogPrivateGroupName[] = "AddHostDialog";
+constexpr auto myAddHostDialogPrivateGroupName = "AddHostDialog"_L1;
 }
 class KLDAPWidgets::AddHostDialogPrivate
 {
@@ -57,14 +57,14 @@ void AddHostDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAddHostDialogPrivateGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myAddHostDialogPrivateGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void AddHostDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myAddHostDialogPrivateGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myAddHostDialogPrivateGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
