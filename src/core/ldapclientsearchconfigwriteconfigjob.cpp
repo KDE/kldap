@@ -83,20 +83,6 @@ void LdapClientSearchConfigWriteConfigJob::writeConfig()
     mConfig.writeEntry(prefix + u"User%1"_s.arg(mServerIndex), mServer.user());
     mConfig.writeEntry(prefix + u"Bind%1"_s.arg(mServerIndex), mServer.bindDn());
 
-    const QString passwordEntry = prefix + u"PwdBind%1"_s.arg(mServerIndex);
-    const QString password = mServer.password();
-    if (!password.isEmpty()) {
-        auto writeJob = new WritePasswordJob(u"ldapclient"_s, this);
-        connect(writeJob, &Job::finished, this, [](QKeychain::Job *baseJob) {
-            if (baseJob->error()) {
-                qCWarning(LDAP_CORE_LOG) << "Error writing password using QKeychain:" << baseJob->errorString();
-            }
-        });
-        writeJob->setKey(passwordEntry);
-        writeJob->setTextData(password);
-        writeJob->start();
-    }
-
     mConfig.writeEntry(prefix + u"TimeLimit%1"_s.arg(mServerIndex), mServer.timeLimit());
     mConfig.writeEntry(prefix + u"SizeLimit%1"_s.arg(mServerIndex), mServer.sizeLimit());
     mConfig.writeEntry(prefix + u"PageSize%1"_s.arg(mServerIndex), mServer.pageSize());
@@ -131,6 +117,23 @@ void LdapClientSearchConfigWriteConfigJob::writeConfig()
     mConfig.writeEntry(prefix + u"UserFilter%1"_s.arg(mServerIndex), mServer.filter().trimmed());
     if (mServer.completionWeight() > -1) {
         mConfig.writeEntry(prefix + u"CompletionWeight%1"_s.arg(mServerIndex), mServer.completionWeight());
+    }
+
+    const QString passwordEntry = prefix + u"PwdBind%1"_s.arg(mServerIndex);
+    const QString password = mServer.password();
+    if (!password.isEmpty()) {
+        auto writeJob = new WritePasswordJob(u"ldapclient"_s, this);
+        connect(writeJob, &Job::finished, this, [this](QKeychain::Job *baseJob) {
+            if (baseJob->error()) {
+                qCWarning(LDAP_CORE_LOG) << "Error writing password using QKeychain:" << baseJob->errorString();
+            }
+            writeLdapClientConfigFinished();
+        });
+        writeJob->setKey(passwordEntry);
+        writeJob->setTextData(password);
+        writeJob->start();
+    } else {
+        writeLdapClientConfigFinished();
     }
 }
 
