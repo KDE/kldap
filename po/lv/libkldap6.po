@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkldap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 18:49+0000\n"
-"PO-Revision-Date: 2025-01-04 15:16+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +30,7 @@ msgstr "Nav LDAP atbalsta..."
 #: core/ldapconnection.cpp:253
 #, kde-format
 msgid "An error occurred during the connection initialization phase."
-msgstr "Gadījās kļūda savienojuma inicializācijas fāzē."
+msgstr "Savienojuma inicializācijas fāzē radās kļūda."
 
 #: core/ldapconnection.cpp:260
 #, kde-format
@@ -47,17 +48,17 @@ msgstr[2] "Neizdevās iestatīt noildzi uz %1 sekundēm."
 #: core/ldapconnection.cpp:286
 #, kde-format
 msgid "Could not set CA certificate file."
-msgstr "Neizdevās iestatīt CA sertifikācijas datni."
+msgstr "Neizdevās iestatīt CA sertifikāta datni."
 
 #: core/ldapconnection.cpp:311
 #, kde-format
 msgid "Invalid TLS require certificate mode."
-msgstr "Nederīgs, TLS pieprasa sertifikācijas režīmu."
+msgstr "Nederīgs TLS sertifikāta pieprasīšanas režīms."
 
 #: core/ldapconnection.cpp:316
 #, kde-format
 msgid "Could not set TLS require certificate mode."
-msgstr "Neizdevās iestatīt, TLS pieprasa sertifikācijas režīmu."
+msgstr "Neizdevās iestatīt TLS sertifikāta pieprasīšanas režīmu."
 
 #: core/ldapconnection.cpp:325
 #, kde-format
@@ -77,7 +78,7 @@ msgstr "Neizdodas iestatīt izmēra ierobežojumu."
 #: core/ldapconnection.cpp:362
 #, kde-format
 msgid "Cannot set time limit."
-msgstr "Neizdodas izstādīt laika ierobežojumu."
+msgstr "Neizdodas iestatīt laika ierobežojumu."
 
 #: core/ldapconnection.cpp:370
 #, kde-format
@@ -90,20 +91,19 @@ msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "
 "(or compatible) client libraries, or complain to your distribution packagers."
 msgstr ""
-"LDAP atbalsts nav kompilēts. Pārkompilējiet „libkldap“ ar „OpenLDAP“ (vai "
-"savietojamu) klienta bibliotēku, vai sūdzieties jūsu distribūcijas "
-"pakotājiem."
+"LDAP atbalsts nav iekompilēts. Pārkompilējiet „libkldap“ ar „OpenLDAP“ (vai "
+"saderīgām) klienta bibliotēkām vai sūdzieties savas distribūcijas pakotājiem."
 
 #: core/ldapsearch.cpp:222
 #, kde-format
 msgid "Cannot access to server. Please reconfigure it."
-msgstr "Neizdevās piekļūt serverim. Lūdzu, to konfigurējiet."
+msgstr "Neizdevās piekļūt serverim. Konfigurējiet to no jauna."
 
 #: widgets/addhostdialog.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Host"
-msgstr "Pievienot resursdatoru:"
+msgstr "Pievienot resursdatoru"
 
 #: widgets/addhostdialog.cpp:99
 #, kde-format
@@ -118,7 +118,7 @@ msgstr "Aktivitātes"
 #: widgets/ldapconfigurewidgetng.cpp:37
 #, kde-format
 msgid "Show only ldap servers on current activity"
-msgstr "Pašreizējai aktivitātei rādīt tikai LDAP serverus"
+msgstr "Rādīt tikai pašreizējās aktivitātes LDAP serverus"
 
 #: widgets/ldapconfigurewidgetng.cpp:120
 #, kde-format
@@ -169,12 +169,12 @@ msgstr "Lietotājs:"
 #: widgets/ldapconfigwidget.cpp:103
 #, kde-format
 msgid "Bind DN:"
-msgstr "Piesaistīt DN:"
+msgstr "Piesaistes DN:"
 
 #: widgets/ldapconfigwidget.cpp:111
 #, kde-format
 msgid "Realm:"
-msgstr "Nogabals:"
+msgstr "Apgabals:"
 
 #: widgets/ldapconfigwidget.cpp:120
 #, kde-format
@@ -305,7 +305,7 @@ msgstr "SASL mehānisms:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Check server"
-msgstr "Atzīmējiet serveri"
+msgstr "Pārbaudīt serveri"
 
 #: widgets/ldapconfigwidget.cpp:320
 #, kde-format
