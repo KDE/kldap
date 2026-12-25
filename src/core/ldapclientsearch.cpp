@@ -38,7 +38,8 @@ public:
 
     ~LdapClientSearchPrivate()
     {
-        if (!mConfigFile.isEmpty()) {
+        // The shared directory watcher may already have been destroyed at exit.
+        if (!mConfigFile.isEmpty() && KDirWatch::exists()) {
             KDirWatch::self()->removeFile(mConfigFile);
         }
     }
