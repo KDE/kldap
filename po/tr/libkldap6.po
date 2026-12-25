@@ -5,13 +5,13 @@
 # Serdar Soytetir <tulliana@gmail.com>, 2008, 2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013, 2014.
 # Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
-# SPDX-FileCopyrightText: 2022, 2023, 2024 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkldap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-30 00:54+0000\n"
-"PO-Revision-Date: 2024-11-27 16:05+0300\n"
+"PO-Revision-Date: 2026-12-24 17:56+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.03.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: core/ldapconnection.cpp:129
 #, kde-format
@@ -102,7 +102,7 @@ msgstr "Sunucuya erişilemedi. Lütfen yeniden yapılandırın."
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Host"
-msgstr "Makine Ekle"
+msgstr "Ana Bilgisayar Ekle"
 
 #: widgets/addhostdialog.cpp:94
 #, kde-format
@@ -123,18 +123,18 @@ msgstr "Geçerli etkinlikte yalnızca LDAP sunucularını göster"
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Host"
-msgstr "Makineyi Düzenle"
+msgstr "Ana Bilgisayarı Düzenle"
 
 #: widgets/ldapconfigurewidgetng.cpp:137
 #, kde-format
 msgid "Do you want to remove setting for host \"%1\"?"
-msgstr "“%1” makinesi için ayarı kaldırmak istiyor musunuz?"
+msgstr "“%1” ana bilgisayarı için ayarı kaldırmak istiyor musunuz?"
 
 #: widgets/ldapconfigurewidgetng.cpp:138
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Host"
-msgstr "Makineyi Kaldır"
+msgstr "Ana Bilgisayarı Kaldır"
 
 #: widgets/ldapconfigurewidgetng.cpp:211
 #, kde-format
@@ -146,19 +146,19 @@ msgstr "Kullanılması gereken tüm sunucuları denetle:"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Add Host…"
-msgstr "Makine &Ekle…"
+msgstr "Ana Bilgisayar &Ekle…"
 
 #: widgets/ldapconfigurewidgetng.cpp:261
 #, kde-format
 msgctxt "@action:button"
 msgid "&Edit Host…"
-msgstr "Makineyi &Düzenle…"
+msgstr "Ana Bilgisayarı &Düzenle…"
 
 #: widgets/ldapconfigurewidgetng.cpp:264
 #, kde-format
 msgctxt "@action:button"
 msgid "&Remove Host"
-msgstr "Maki&neyi Kaldır"
+msgstr "&Ana Bilgisayarı Kaldır"
 
 #: widgets/ldapconfigwidget.cpp:95
 #, kde-format
@@ -183,7 +183,7 @@ msgstr "Parola:"
 #: widgets/ldapconfigwidget.cpp:128
 #, kde-format
 msgid "Host:"
-msgstr "Makine:"
+msgstr "Ana bilgisayar:"
 
 #: widgets/ldapconfigwidget.cpp:137
 #, kde-format
