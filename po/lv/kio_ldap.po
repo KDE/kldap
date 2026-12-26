@@ -4,21 +4,22 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_ldap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:52+0000\n"
-"PO-Revision-Date: 2024-10-02 20:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.08.0\n"
 
 #: kio_ldap.cpp:88
 #, kde-format
@@ -41,7 +42,7 @@ msgstr ""
 #: kio_ldap.cpp:294
 #, kde-format
 msgid "LDAP Login"
-msgstr "LDAP ierakstīšanās"
+msgstr "LDAP pierakstīšanās"
 
 #: kio_ldap.cpp:296
 #, kde-format
