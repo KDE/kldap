@@ -84,7 +84,7 @@ msgid ""
 "LDAP support not compiled in. Please recompile libkldap with the OpenLDAP "
 "(or compatible) client libraries, or complain to your distribution packagers."
 msgstr ""
-"LDAP qöllab-quvvatlaşi kompilyatsiya qilinmagan. Iltimos, libkldapʼni "
+"LDAP qöllab-quvvatlaşi kompilyatsiya qilinmagan. Iltimos, libkldapni "
 "OpenLDAP (yoki mos) mijoz kutubxonalari bilan qayta kompilyatsiya qiling "
 "yoki distributiv paket yaratuvçilariga murojaat qiling."
 

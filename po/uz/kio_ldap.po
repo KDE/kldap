@@ -36,7 +36,7 @@ msgstr ""
 #: kio_ldap.cpp:294
 #, kde-format
 msgid "LDAP Login"
-msgstr "LDAPʼga kiriş"
+msgstr "LDAPga kiriş"
 
 #: kio_ldap.cpp:296
 #, kde-format
