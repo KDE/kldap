@@ -86,6 +86,10 @@ LdapClientSearch::~LdapClientSearch() = default;
 
 void LdapClientSearch::LdapClientSearchPrivate::init(const QStringList &attributes)
 {
+    q->connect(&mDataTimer, &QTimer::timeout, q, [this]() {
+        slotDataTimer();
+    });
+
     if (!KProtocolInfo::isKnownProtocol(QUrl(u"ldap://localhost"_s))) {
         mNoLDAPLookup = true;
         return;
@@ -100,7 +104,6 @@ void LdapClientSearch::LdapClientSearchPrivate::init(const QStringList &attribut
 
     mConfigFile = QStandardPaths::writableLocation(QStandardPaths::ConfigLocation) + u"/kabldaprc"_s;
     KDirWatch::self()->addFile(mConfigFile);
-
     readConfig();
     q->connect(KDirWatch::self(), &KDirWatch::dirty, q, [this](const QString &filename) {
         slotFileChanged(filename);
@@ -194,10 +197,6 @@ void LdapClientSearch::LdapClientSearchPrivate::readConfig()
 
             mClients.append(ldapClient);
         }
-
-        q->connect(&mDataTimer, &QTimer::timeout, q, [this]() {
-            slotDataTimer();
-        });
     }
 }
 
