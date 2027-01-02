@@ -65,7 +65,7 @@ public:
         W_TIMELIMIT = 0x800,
         W_SIZELIMIT = 0x1000,
         W_PAGESIZE = 0x2000,
-        W_ALL = 0x2fff
+        W_ALL = 0x3fff
     };
     Q_DECLARE_FLAGS(WinFlags, WinFlag)
     Q_FLAG(WinFlags)
