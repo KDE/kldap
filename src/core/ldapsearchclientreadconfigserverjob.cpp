@@ -38,7 +38,9 @@ bool LdapSearchClientReadConfigServerJob::canStart() const
 
 void LdapSearchClientReadConfigServerJob::slotConfigLoaded(const KLDAPCore::LdapServer &server)
 {
-    mLdapClient->setServer(server);
+    if (mLdapClient) {
+        mLdapClient->setServer(server);
+    }
     deleteLater();
 }
 

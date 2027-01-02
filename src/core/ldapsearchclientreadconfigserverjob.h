@@ -9,6 +9,7 @@
 #include "kldap_core_export.h"
 #include <KConfigGroup>
 #include <QObject>
+#include <QPointer>
 namespace KLDAPCore
 {
 class LdapServer;
@@ -96,7 +97,7 @@ public:
 
 private:
     KLDAP_CORE_NO_EXPORT void slotConfigLoaded(const KLDAPCore::LdapServer &server);
-    LdapClient *mLdapClient = nullptr;
+    QPointer<LdapClient> mLdapClient;
     KConfigGroup mConfig;
     int mCurrentIndex = -1;
     bool mActive = false;
