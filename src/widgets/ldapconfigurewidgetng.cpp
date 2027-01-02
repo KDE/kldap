@@ -100,6 +100,8 @@ void LdapConfigureWidgetNg::updateButtons()
     mRemoveButton->setEnabled(state);
 
     if (!mHostListView->selectionModel()->hasSelection()) {
+        mUpButton->setEnabled(false);
+        mDownButton->setEnabled(false);
         return;
     }
     const QModelIndex index = mHostListView->selectionModel()->selectedRows().constFirst();
